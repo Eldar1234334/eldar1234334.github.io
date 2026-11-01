@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.eldar1234334.spellquest.alphabet",
+    "sha256_cert_fingerprints": [
+      "CA:A0:A3:35:5F:C7:8D:D3:05:EB:5F:FB:0F:C7:0E:92:E1:B8:0F:77:C1:67:B8:A3:EE:A6:4D:37:6D:AF:DC:14",
+      "26:45:1E:60:A0:4C:ED:A6:1D:BF:1B:D4:C6:8D:A5:6C:DE:E0:4B:EE:C2:BA:47:17:38:88:41:30:32:94:EB:D7"
+    ]
+  }
+}]
