@@ -16,7 +16,7 @@ All papers are in one file, `eldar-dadon/research.html`.
 
 1. Open the file on GitHub and click the pencil icon.
 2. Copy one whole block, from `<article>` to `</article>`.
-3. Paste it under the right heading (Publications, Submitted papers or Working papers), newest first.
+3. Paste it under the right heading (Publications or Working papers), newest first.
 4. Change the title, coauthors, status, abstract and links. Delete any line you do not need.
 5. Commit. The site updates by itself within a few minutes.
 
@@ -39,6 +39,12 @@ A full block looks like this:
 ```
 
 When a paper is accepted, move its block to Publications and change the status line. Put PDFs in `eldar-dadon/files/`, after checking that the journal allows posting them.
+
+## Google and Google Scholar
+
+- `eldar-dadon/sitemap.xml` lists the pages for Google Search Console. Add a line if you add a page.
+- `google4f9bc2f8637d114f.html` proves to Search Console that you own the site. Do not delete it.
+- Google Scholar finds a paper through a direct link to its PDF on `research.html`. The PDF must be under 5 MB, with the title in large type and the author names below it on the first page.
 
 ## Other changes
 
